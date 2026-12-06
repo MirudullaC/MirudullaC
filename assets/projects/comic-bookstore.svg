@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="435" height="200"
+     viewBox="0 0 435 200">
+
+    <defs>
+        <clipPath id="card">
+            <rect width="435" height="200" rx="14"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#card)">
+
+        <rect width="435" height="200"
+              fill="#FAF7FB"/>
+
+        <rect width="435" height="100"
+              fill="#C9D9C4"/>
+
+        <g transform="translate(217.5 34)"
+           fill="none"
+           stroke="#725478"
+           stroke-width="2.5"
+           stroke-linecap="round"
+           stroke-linejoin="round">
+
+        <path d="M0 -13 Q-12 -22 -24 -15 V17
+                 Q-12 10 0 19
+                 Q12 10 24 17 V-15
+                 Q12 -22 0 -13Z"/>
+        <path d="M0 -13 V19"/>
+
+        </g>
+
+        <g font-family="Arial, Helvetica, sans-serif"
+           text-anchor="middle"
+           fill="#725478">
+
+            <text x="217.5" y="82"
+                  font-size="19" font-weight="700">
+                Comic Bookstore
+            </text>
+
+            <text x="217.5" y="124"
+                  font-size="12" font-weight="600">
+                PHP · Web Development
+            </text>
+
+            <text x="217.5" y="148"
+                  font-size="12">
+                Comic bookstore web application.
+            </text>
+
+            <text x="217.5" y="181"
+                  font-size="12" font-weight="600">
+                View Project
+            </text>
+
+        </g>
+
+    </g>
+
+    <rect x="0.75" y="0.75"
+          width="433.5" height="198.5"
+          rx="14" fill="none"
+          stroke="#C9D9C4" stroke-width="1.5"/>
+
+</svg>

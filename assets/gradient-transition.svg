@@ -1,0 +1,110 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="65"
+     viewBox="0 0 900 65">
+
+  <title>Professional focus and expertise</title>
+
+  <style>
+    /* Light mode */
+    .orchid {
+      stop-color: #725478;
+    }
+
+    .rose {
+      stop-color: #925B79;
+    }
+
+    .sage {
+      stop-color: #506B4A;
+    }
+
+    /* Dark mode */
+    @media (prefers-color-scheme: dark) {
+      .orchid {
+        stop-color: #E5D6F0;
+      }
+
+      .rose {
+        stop-color: #E4C6D8;
+      }
+
+      .sage {
+        stop-color: #C9D9C4;
+      }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="textGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+
+      <stop offset="0%" class="orchid"/>
+      <stop offset="50%" class="rose"/>
+      <stop offset="100%" class="sage"/>
+
+      <animateTransform
+          attributeName="gradientTransform"
+          type="translate"
+          values="0 0;0.15 0;0 0"
+          dur="8s"
+          repeatCount="indefinite"/>
+
+    </linearGradient>
+  </defs>
+
+  <g font-family="Arial, Helvetica, sans-serif"
+     font-size="23"
+     font-weight="600"
+     text-anchor="middle"
+     fill="url(#textGradient)">
+
+    <!-- Phrase 1 -->
+    <text x="450" y="40" opacity="1">
+      Engineering scalable data solutions
+
+      <animate attributeName="opacity"
+               values="1;1;0;0;1"
+               keyTimes="0;0.18;0.23;0.95;1"
+               dur="16s"
+               repeatCount="indefinite"/>
+    </text>
+
+    <!-- Phrase 2 -->
+    <text x="450" y="40" opacity="0">
+      Transforming data into insights
+
+      <animate attributeName="opacity"
+               values="0;0;1;1;0;0"
+               keyTimes="0;0.23;0.28;0.43;0.48;1"
+               dur="16s"
+               repeatCount="indefinite"/>
+    </text>
+
+    <!-- Phrase 3 -->
+    <text x="450" y="40" opacity="0">
+      Building full-stack applications
+
+      <animate attributeName="opacity"
+               values="0;0;1;1;0;0"
+               keyTimes="0;0.48;0.53;0.68;0.73;1"
+               dur="16s"
+               repeatCount="indefinite"/>
+    </text>
+
+    <!-- Phrase 4 -->
+    <text x="450" y="40" opacity="0">
+      Connecting technology with purpose
+
+      <animate attributeName="opacity"
+               values="0;0;1;1;0;0"
+               keyTimes="0;0.73;0.78;0.90;0.95;1"
+               dur="16s"
+               repeatCount="indefinite"/>
+    </text>
+
+  </g>
+
+</svg>

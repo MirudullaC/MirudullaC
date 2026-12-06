@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="435" height="200"
+     viewBox="0 0 435 200">
+
+    <defs>
+        <clipPath id="card">
+            <rect width="435" height="200" rx="14"/>
+        </clipPath>
+    </defs>
+
+    <g clip-path="url(#card)">
+
+        <rect width="435" height="200"
+              fill="#FAF7FB"/>
+
+        <rect width="435" height="100"
+              fill="#E5D6F0"/>
+
+        <g transform="translate(217.5 34)"
+           fill="none"
+           stroke="#725478"
+           stroke-width="2.5"
+           stroke-linecap="round"
+           stroke-linejoin="round">
+
+        <path d="M-24 -9 L0 -23 L24 -9 Z"/>
+        <path d="M-17 -5 V15 M-6 -5 V15
+                 M6 -5 V15 M17 -5 V15"/>
+        <path d="M-24 20 H24 M-20 15 H20"/>
+
+        </g>
+
+        <g font-family="Arial, Helvetica, sans-serif"
+           text-anchor="middle"
+           fill="#725478">
+
+            <text x="217.5" y="82"
+                  font-size="19" font-weight="700">
+                Banking Analytics
+            </text>
+
+            <text x="217.5" y="124"
+                  font-size="12" font-weight="600">
+                Microsoft Fabric · Lakehouse
+            </text>
+
+            <text x="217.5" y="148"
+                  font-size="12">
+                Data transformation and analytical modelling.
+            </text>
+
+            <text x="217.5" y="181"
+                  font-size="12" font-weight="600">
+                Coming Soon
+            </text>
+
+        </g>
+
+    </g>
+
+    <rect x="0.75" y="0.75"
+          width="433.5" height="198.5"
+          rx="14" fill="none"
+          stroke="#E5D6F0" stroke-width="1.5"/>
+
+</svg>
