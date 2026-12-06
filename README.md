@@ -16,13 +16,9 @@
 <!-- Social Links -->
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mirudulla-chandrasekaran/">
-    <img src="assets/social/linkedin.svg" width="190" alt="Connect on LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/mirudulla-chandrasekaran/"><img src="assets/social/linkedin.svg" width="190" alt="Connect on LinkedIn" /></a>
   &nbsp;
-  <a href="https://github.com/MirudullaC">
-    <img src="assets/social/github.svg" width="190" alt="Follow on GitHub" />
-  </a>
+  <a href="https://github.com/MirudullaC"><img src="assets/social/github.svg" width="190" alt="Follow on GitHub" /></a>
 </p>
 
 <!-- About Me -->
@@ -72,23 +68,15 @@ I am passionate about transforming raw data into meaningful insights, designing 
 <h2 align="center">Featured Web Development Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/MirudullaC/PetAdoption_Capstone">
-    <img src="assets/projects/pet-connect.svg" width="47%" alt="Pet Connect" />
-  </a>
+  <a href="https://github.com/MirudullaC/PetAdoption_Capstone"><img src="assets/projects/pet-connect.svg" width="47%" alt="Pet Connect" /></a>
   &nbsp;
-  <a href="https://github.com/MirudullaC/PHP_Comic_bookstore">
-    <img src="assets/projects/comic-bookstore.svg" width="47%" alt="Comic Bookstore" />
-  </a>
+  <a href="https://github.com/MirudullaC/PHP_Comic_bookstore"><img src="assets/projects/comic-bookstore.svg" width="47%" alt="Comic Bookstore" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MirudullaC/ChocWave">
-    <img src="assets/projects/chocwave.svg" width="47%" alt="ChocWave" />
-  </a>
+  <a href="https://github.com/MirudullaC/ChocWave"><img src="assets/projects/chocwave.svg" width="47%" alt="ChocWave" /></a>
   &nbsp;
-  <a href="https://github.com/MirudullaC/Amelia-Frost">
-    <img src="assets/projects/amelia-frost.svg" width="47%" alt="Amelia Frost" />
-  </a>
+  <a href="https://github.com/MirudullaC/Amelia-Frost"><img src="assets/projects/amelia-frost.svg" width="47%" alt="Amelia Frost" /></a>
 </p>
 
 
