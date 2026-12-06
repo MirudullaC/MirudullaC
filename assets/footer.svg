@@ -1,0 +1,117 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="200"
+     viewBox="0 0 900 200"
+     role="img"
+     aria-labelledby="footer-title">
+
+  <title id="footer-title">
+    Let's Connect - Mirudulla Chandrasekaran
+  </title>
+
+  <defs>
+
+    <!-- Background gradient -->
+    <linearGradient id="background"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5D6F0"/>
+      <stop offset="33%" stop-color="#FAF7FB"/>
+      <stop offset="66%" stop-color="#E4C6D8"/>
+      <stop offset="100%" stop-color="#C9D9C4"/>
+    </linearGradient>
+
+    <!-- Rounded corners -->
+    <clipPath id="rounded">
+      <rect width="900" height="200" rx="16"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#rounded)">
+
+    <!-- Background -->
+    <rect width="900"
+          height="200"
+          fill="url(#background)"/>
+
+    <!-- Footer typography -->
+    <g font-family="Arial, Helvetica, sans-serif"
+       text-anchor="middle"
+       fill="#725478">
+
+      <text x="450" y="66"
+            font-size="29"
+            font-weight="600">
+        Thanks for Visiting!
+      </text>
+
+      <text x="450" y="98"
+            font-size="17">
+        Always learning. Always building.
+      </text>
+
+
+    </g>
+
+    <!-- Dusty rose wave -->
+    <path fill="#E4C6D8"
+          opacity="0.85"
+          d="M0 140 Q225 110 450 145 T900 135 V200 H0Z">
+
+      <animate attributeName="d"
+               dur="9s"
+               repeatCount="indefinite"
+               values="
+                 M0 140 Q225 110 450 145 T900 135 V200 H0Z;
+                 M0 135 Q225 165 450 135 T900 145 V200 H0Z;
+                 M0 140 Q225 110 450 145 T900 135 V200 H0Z
+               "/>
+
+    </path>
+
+    <!-- Muted sage wave -->
+    <path fill="#C9D9C4"
+          opacity="0.9"
+          d="M0 160 Q225 135 450 160 T900 150 V200 H0Z">
+
+      <animate attributeName="d"
+               dur="7s"
+               repeatCount="indefinite"
+               values="
+                 M0 160 Q225 135 450 160 T900 150 V200 H0Z;
+                 M0 150 Q225 180 450 150 T900 160 V200 H0Z;
+                 M0 160 Q225 135 450 160 T900 150 V200 H0Z
+               "/>
+
+    </path>
+
+    <!-- Soft orchid wave -->
+    <path fill="#E5D6F0"
+          opacity="0.95"
+          d="M0 178 Q225 155 450 178 T900 170 V200 H0Z">
+
+      <animate attributeName="d"
+               dur="8s"
+               repeatCount="indefinite"
+               values="
+                 M0 178 Q225 155 450 178 T900 170 V200 H0Z;
+                 M0 170 Q225 190 450 170 T900 178 V200 H0Z;
+                 M0 178 Q225 155 450 178 T900 170 V200 H0Z
+               "/>
+
+    </path>
+
+    <!-- Signature -->
+    <text x="450" y="190"
+          text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="12"
+          fill="#725478">
+      Made with passion &amp; purpose
+    </text>
+
+  </g>
+
+</svg>
